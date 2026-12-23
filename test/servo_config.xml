@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Servo>
+    <Axis name="X">
+        <Speed>1500</Speed>
+        <Acceleration>500</Acceleration>
+        <Deceleration>500</Deceleration>
+        <Torque>250</Torque>
+    </Axis>
+    <Axis name="Y">
+        <Speed>800</Speed>
+        <Acceleration>300</Acceleration>
+        <Deceleration>300</Deceleration>
+    </Axis>
+    <Axis name="Z">
+        <Speed>600</Speed>
+        <Acceleration>200</Acceleration>
+        <Deceleration>200</Deceleration>
+    </Axis>
+</Servo>
